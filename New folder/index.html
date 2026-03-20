@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lovely Mongolia 💕</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Comic Sans MS", cursive;
+            background: linear-gradient(to bottom, #aee1f9, #fdf6f0);
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            padding: 20px;
+            color: white;
+            font-size: 30px;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            width: 300px;
+            margin: 20px auto;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        button {
+            background-color: #ff9aa2;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 15px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff6f91;
+        }
+
+        .fact {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #444;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 10px;
+            background: #ffd3b6;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    🌸 Монгол аяллын лавлах 🌸
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🐎 Үзэсгэлэнт газар</h2>
+        <p>Нуур, гол, уул толгод.</p>
+    </div>
+
+    <div class="card">
+        <h2>🏕️ Уламжлал, ёс заншил</h2>
+        <p>Эрт үеэс өвлөгдөж ирсэн уламжлал</p>
+    </div>
+
+    <div class="card">
+        <h2>✨ Сонирхолтой баримт</h2>
+        <button onclick="showFact()">Give me a fact!</button>
+        <div class="fact" id="factBox"></div>
+    </div>
+
+</div>
+
+<footer>
+    Монгол улсын тухай
+</footer>
+
+<script>
+    const facts = [
+        "Монгол улсад адуун сүргийн тоо толгой нь хүн амаасаа давсан байдаг",
+        "Говийн цөл Азийн хамгийн том цөл юм",
+        "Хангай газарт хэсэгхэн говь маягийн тасархайтай",
+        "Монгол улс нь зуны улиралд эрийн 3 наадмыг хийдэг цор ганц улс ",
+        "Мал аж ахуй маш сайн хөгжсөн ",
+        "Монголд улсын ард иргэдийн дөрөвний нэг нь нүүдэлчин хэвээр байна",
+        "Монголын нийслэл дэлхийн хамгийн хүйтэн нийслэл юм",
+        "Чингис хааны Монголын эзэнт гүрэн хүн төрөлхтний түүхэндэх хамгийн том эзэнт гүрэн юм",
+        "Монголд жилд 260 орчим өдөр тэнгэр цэлмэг байдаг",
+        "Газар нутгийн хэмжээгээр Азийн зургаа, дэлхийн 18 дахь том тусгаар улс",
+        "Тусгаар орнуудаас нэг хүнд ногддог нутаг дэвсгэрийн хэмжээгээр дэлхийд тэргүүлдэг",
+
+   ];
+
+    function showFact() {
+        const randomIndex = Math.floor(Math.random() * facts.length);
+        document.getElementById("factBox").innerText = facts[randomIndex];
+    }
+</script>
+
+</body>
+</html>
